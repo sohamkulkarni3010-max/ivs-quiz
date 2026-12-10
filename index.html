@@ -13,8 +13,8 @@
    PICTURE: chunky buzzer answer buttons with hard offset shadows on an electric blue stage.
    COLOUR and TYPE: electric blue stage, sunflower yellow, bubblegum pink, black outlines, white cards. Bowlby One titles, Rubik text.
    LAYOUT: one stage at a time: lobby, question, results, leaderboard. */
-:root{--stage:#2340ff;--stage2:#1a2fd1;--yel:#ffd400;--pink:#ff5fa2;--mint:#3ee0a4;--red:#ff4b3e;--ink:#121212;--card:#fff;--soft:#f3f1ff;--txt:#121212;--sh:6px 6px 0 var(--ink)}
-@media (prefers-color-scheme:dark){:root{--stage:#0f1a8c;--stage2:#0b136b;--card:#1b1b22;--soft:#262633;--txt:#f4f4f8}}
+:root{--stage:#2340ff;--stage2:#1a2fd1;--yel:#ffd400;--pink:#ff5fa2;--mint:#3ee0a4;--red:#ff4b3e;--ink:#121212;--card:#fff;--soft:#f3f1ff;--txt:#121212;--sh:6px 6px 0 var(--ink);--acc:#2340ff}
+@media (prefers-color-scheme:dark){:root{--stage:#0f1a8c;--stage2:#0b136b;--card:#1b1b22;--soft:#262633;--txt:#f4f4f8;--acc:#9ec5ff}}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--stage);color:var(--txt);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip;min-height:100vh;background-image:radial-gradient(circle at 15% 10%,rgba(255,255,255,.16) 0 2px,transparent 3px),radial-gradient(circle at 80% 40%,rgba(255,255,255,.12) 0 2px,transparent 3px);background-size:90px 90px,130px 130px}
@@ -61,7 +61,7 @@ button{cursor:pointer}
 .rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .rule{padding:18px}
 .rule b{display:block;font-family:"Bowlby One",sans-serif;font-size:30px;line-height:1}
-.rule:nth-child(1) b{color:var(--stage)}.rule:nth-child(2) b{color:var(--pink)}.rule:nth-child(3) b{color:#e0a800}
+.rule:nth-child(1) b{color:var(--acc)}.rule:nth-child(2) b{color:var(--pink)}.rule:nth-child(3) b{color:#e0a800}
 .mini{margin-top:28px;padding:20px}
 .mini ol{margin:10px 0 0;padding-left:1.4em}
 .mini li{padding:4px 0}
@@ -112,7 +112,7 @@ button{cursor:pointer}
 .opt.right{background:var(--mint)}
 .opt.wrong{background:var(--red);color:#fff}
 .opt.dim{opacity:.5}
-.pop{position:absolute;right:20px;top:14px;font-family:"Bowlby One",sans-serif;font-size:34px;color:var(--stage);text-shadow:3px 3px 0 var(--yel);animation:pop 1s ease-out forwards;pointer-events:none}
+.pop{position:absolute;right:20px;top:14px;font-family:"Bowlby One",sans-serif;font-size:34px;color:var(--acc);text-shadow:3px 3px 0 var(--yel);animation:pop 1s ease-out forwards;pointer-events:none}
 @keyframes pop{0%{transform:scale(.4);opacity:0}25%{transform:scale(1.2);opacity:1}100%{transform:translateY(-40px);opacity:0}}
 .shake{animation:shake .35s}
 @keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
@@ -145,7 +145,7 @@ details p{margin-top:10px}
 
 <style>
 .res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding:30px;margin-top:10px}
-.big{font-family:"Bowlby One",sans-serif;font-size:clamp(60px,11vw,120px);line-height:1;color:var(--stage);text-shadow:5px 5px 0 var(--yel)}
+.big{font-family:"Bowlby One",sans-serif;font-size:clamp(60px,11vw,120px);line-height:1;color:var(--acc);text-shadow:5px 5px 0 var(--yel)}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
 .stats span{background:var(--soft);border:3px solid var(--ink);border-radius:99px;padding:4px 14px;font-weight:700}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
