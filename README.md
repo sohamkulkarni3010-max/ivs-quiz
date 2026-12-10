@@ -1,6 +1,6 @@
-# Valuation Showdown: IVS 102 quiz
+# Valuation Showdown: IVS 102 and 103 quiz
 
-A game-show quiz on IVS 102 Bases of Value: 10 fictional cases, 20 multiple-choice questions, the IVS clause behind every answer and a live leaderboard. Every answer shows the relevant IVS clause and a detailed explanation.
+A game-show quiz on IVS 102 Bases of Value and IVS 103 Valuation Approaches: 15 fictional cases with one judgement-based question each, and a live leaderboard. Every answer shows the relevant IVS clause and a detailed explanation.
 
 ## Files
 
@@ -28,4 +28,4 @@ Delete documents in the `attempts` collection from the Firebase console. The sit
 
 ## Limits
 
-Scores are calculated in the browser, so a determined person could post a fake score. The rules cap scores at 20, but this is a study game, not an exam system.
+Scores are calculated in the browser, so a determined person could post a fake score. The rules cap scores at 15, but this is a study game, not an exam system.
