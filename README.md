@@ -10,6 +10,7 @@ A game-show quiz on IVS 102 Bases of Value and IVS 103 Valuation Approaches: 15 
 
 ## Scoring
 
+- Cases come in a new random order for every attempt, and the four options are shuffled too.
 - One mark per correct answer; the first answer on each question is final.
 - No time limit, points or streaks.
 - The leaderboard keeps each player's best score; ties go to whoever reached it first.
